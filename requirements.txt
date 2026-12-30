@@ -1,0 +1,20 @@
+# Python 3.13 on Windows 10/11
+# UI, AI and screen
+PySide6-Essentials>=6.8
+anthropic>=2.25
+requests>=2.32
+aiohttp>=3.11            # live screen (Gemini)
+mss>=10.2
+dxcam>=0.3; sys_platform == "win32"
+pyautogui>=0.9.54
+pyperclip>=1.9
+pillow>=11.0
+numpy>=2.1
+opencv-python-headless>=4.10
+rapidocr>=3.10           # reads labels locally
+# Voice
+sounddevice>=0.5
+faster-whisper>=1.2
+onnxruntime>=1.20
+# Chess mode and Lichess bot (GPL-3.0, see README)
+chess>=1.11

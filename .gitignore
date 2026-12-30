@@ -1,0 +1,47 @@
+# Keys and personal settings: never commit these
+.env
+.env.*
+!.env.example
+config.json
+config.local.json
+secrets.*
+*.key
+
+# Logs, timings, screenshots, learned clicks
+*.log
+timings*.csv
+telemetrie*.csv
+prime_ai_debug/
+desktop_ki_debug/
+screenshots/
+gedaechtnis/
+memory/
+
+# Your own game profiles and modules
+/games/*
+!/games/_template.py
+!/games/numbers_2048.py
+/spiele/*
+!/spiele/_vorlage.py
+!/spiele/zahlen_2048.py
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Backups, archives, engines
+backup/
+backups/
+*.bak
+*.zip
+stockfish*/
+*.exe
+
+# System and editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.idea/
+.vscode/
